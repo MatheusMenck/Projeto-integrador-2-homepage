@@ -286,12 +286,12 @@ section {
 .hero-content {
   position: relative;
   z-index: 2;
-  padding: 7.5rem 0 5rem;
+  padding: 7.5rem 1.5rem 5rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 3.5rem;
   align-items: center;
-  margin: 0 1rem;
+  margin: 0 auto;
 }
 
 .hero-badge {
@@ -1781,7 +1781,7 @@ details.pc-accordion[open] .pc-chevron {
 @media (max-width: 992px) {
   .hero-content {
     grid-template-columns: 1fr;
-    padding: 6rem 0 4rem;
+    padding: 6rem 1.5rem 4rem;
   }
   
   .sobre-grid,
@@ -1817,7 +1817,7 @@ details.pc-accordion[open] .pc-chevron {
   }
 
   .hero-content {
-    padding: 6rem 0 3rem;
+    padding: 6rem 1.25rem 3rem;
   }
 
   .hero-stats-grid {
@@ -1886,6 +1886,10 @@ details.pc-accordion[open] .pc-chevron {
 }
 
 @media (max-width: 480px) {
+  .hero-content {
+    padding: 5rem 1rem 3rem;
+  }
+
   .hero-stats-grid {
     grid-template-columns: 1fr;
   }
